@@ -14,11 +14,9 @@ while playing:
         print("당신을 천재로 임명합니다!")
         break
     elif user_choice > pc_choice:
-        print("조금만 더 작게 입력해보세요~")
+        print("땡!!\n조금만 더 작게 입력해보세요~")
     elif user_choice < pc_choice:
-        print("조금만 더 크게 입력해보세요~")
-    elif user_choice != pc_choice:
-        print("땡!")
+        print("땡!!\n조금만 더 크게 입력해보세요~")
 
     user_choice = int(input("번호를 맞춰보세요~: "))
 
